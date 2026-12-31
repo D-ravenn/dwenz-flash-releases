@@ -9,13 +9,6 @@
       "trigger_name": "J",
       "steps": [
         {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
-        {
           "type": "mouse_coord",
           "x": 1818,
           "y": 31,
@@ -81,13 +74,6 @@
       "trigger_vk": 51,
       "trigger_name": "3",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1818,
@@ -302,13 +288,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 82,
           "key": "R",
           "scan": 19,
@@ -371,13 +350,6 @@
       "trigger_vk": 222,
       "trigger_name": "'",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1818,
@@ -492,13 +464,6 @@
       "trigger_vk": 6,
       "trigger_name": "Mouse5 (X2)",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1818,
@@ -647,13 +612,6 @@
       "trigger_vk": 6,
       "trigger_name": "XButton2 (Mouse5)",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1818,
@@ -810,13 +768,6 @@
       "trigger_vk": 86,
       "trigger_name": "V",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1818,

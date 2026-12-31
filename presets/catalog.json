@@ -103,12 +103,12 @@
         {
           "name": "Prapad",
           "trigger": "J",
-          "steps": "Click(1818,31) → R → E → R…"
+          "steps": "Click(1818,31) → R → E → R"
         },
         {
           "name": "Visa Crow",
           "trigger": "3",
-          "steps": "Click(1818,31) → R → E → R → 3 → 3…"
+          "steps": "Click(1818,31) → R → E → R → 3 → 3 → 3"
         },
         {
           "name": "Ashbata",
@@ -123,27 +123,27 @@
         {
           "name": "Party Sync",
           "trigger": "R",
-          "steps": "R → R → R → R → R → R → R…"
+          "steps": "R → R → R → R → R → R → R → R"
         },
         {
           "name": "Buff wings & mantra Shield",
           "trigger": "'",
-          "steps": "Click(1818,31) → F7 → F7 → F7 → Click(1818,31) → 600ms…"
+          "steps": "Click(1818,31) → F7 → F7 → F7 → Click(1818,31) → 600ms → Click(1818,31)…"
         },
         {
           "name": "Jamush & Ashbata",
           "trigger": "Mouse5 (X2)",
-          "steps": "Click(1818,31) → R → E → R → F1 → F1 → F1…"
+          "steps": "Click(1818,31) → R → E → R → F1 → F1 → F1 → Click(1818,31)…"
         },
         {
           "name": "Prapad & Ashbata",
           "trigger": "XButton2 (Mouse5)",
-          "steps": "Click(1818,31) → R → E → R → 5 → 5…"
+          "steps": "Click(1818,31) → R → E → R → 5 → 5 → 5…"
         },
         {
           "name": "Pauba Parya",
           "trigger": "V",
-          "steps": "Click(1818,31) → R → E → R → F1 → F1…"
+          "steps": "Click(1818,31) → R → E → R → F1 → F1 → F1"
         }
       ]
     },
