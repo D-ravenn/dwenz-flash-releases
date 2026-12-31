@@ -166,7 +166,7 @@
         {
           "name": "SLEEP",
           "trigger": "]",
-          "steps": "F1 → F1 → F1 → R → R → R → R…"
+          "steps": "F1 → F1 → F1 → R → R → R → R → R…"
         },
         {
           "name": "SIDHARU , ZAKUTI, HIMA TIRIKA",
@@ -186,12 +186,12 @@
         {
           "name": "Wep on OFF Shield Slot 2",
           "trigger": "Q",
-          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms…"
+          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms → Click(1163,301)…"
         },
         {
           "name": "Wep on OFF Shield Slot1",
           "trigger": "Tab",
-          "steps": "I → Click(1257,118) → Click(1257,118) → 150ms…"
+          "steps": "I → Click(1257,118) → Click(1257,118) → 150ms → Click(1129,295)…"
         },
         {
           "name": "ICE",

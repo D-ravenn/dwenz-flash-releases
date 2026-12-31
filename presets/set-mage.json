@@ -91,13 +91,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 112,
           "key": "F1",
           "scan": 59,
@@ -195,13 +188,6 @@
       "trigger_vk": 5,
       "trigger_name": "XButton1 (Mouse4)",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1682,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 52,
@@ -607,13 +593,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 73,
           "key": "I",
           "scan": 23,
@@ -720,13 +699,6 @@
       "trigger_vk": 9,
       "trigger_name": "Tab",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 73,
