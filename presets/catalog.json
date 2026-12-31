@@ -88,6 +88,64 @@
           "steps": "F1 → F1 → R → R → R → F4"
         }
       ]
+    },
+    {
+      "id": "set-yuda",
+      "name": "[Main] Set Yuda",
+      "class": "Yuda",
+      "role": "PvP",
+      "version": "1.0",
+      "author": "Dwenz",
+      "description": "Official Yuda PvP & War combo set: Prapad, Visa Crow, Ashbata, Fast Normal, Party Sync, and shield buffs.",
+      "file": "presets/set-yuda.json",
+      "combo_count": 9,
+      "preview": [
+        {
+          "name": "Prapad",
+          "trigger": "J",
+          "steps": "Click(1818,31) → R → E → R…"
+        },
+        {
+          "name": "Visa Crow",
+          "trigger": "3",
+          "steps": "Click(1818,31) → R → E → R → 3 → 3…"
+        },
+        {
+          "name": "Ashbata",
+          "trigger": "Mouse4 (X1)",
+          "steps": "Click(0,0) → 5 → 5 → R → R → 6 → 6"
+        },
+        {
+          "name": "FAST NORMAL",
+          "trigger": "Space",
+          "steps": "LButton → 7 → 2 → R → R…"
+        },
+        {
+          "name": "Party Sync",
+          "trigger": "R",
+          "steps": "R → R → R → R → R → R → R…"
+        },
+        {
+          "name": "Buff wings & mantra Shield",
+          "trigger": "'",
+          "steps": "Click(1818,31) → F7 → F7 → F7 → Click(1818,31) → 600ms…"
+        },
+        {
+          "name": "Jamush & Ashbata",
+          "trigger": "Mouse5 (X2)",
+          "steps": "Click(1818,31) → R → E → R → F1 → F1 → F1…"
+        },
+        {
+          "name": "Prapad & Ashbata",
+          "trigger": "XButton2 (Mouse5)",
+          "steps": "Click(1818,31) → R → E → R → 5 → 5…"
+        },
+        {
+          "name": "Pauba Parya",
+          "trigger": "V",
+          "steps": "Click(1818,31) → R → E → R → F1 → F1…"
+        }
+      ]
     }
   ]
 }
