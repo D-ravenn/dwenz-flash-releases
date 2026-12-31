@@ -1,0 +1,381 @@
+{
+  "name": "[Main] Extra Presets",
+  "pause_vk": 107,
+  "items": [
+    {
+      "name": "ICE , HIMA , RU",
+      "enabled": false,
+      "trigger_vk": 32,
+      "trigger_name": "Space",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1682,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 2
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 5
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "ICE , HIMA , RU",
+      "enabled": false,
+      "trigger_vk": 32,
+      "trigger_name": "Space",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1682,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "scan": 11,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 2
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 5
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Stam",
+      "enabled": false,
+      "trigger_vk": 49,
+      "trigger_name": "1",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1041,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1041,
+          "y": 480,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1041,
+          "y": 480,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 49,
+          "key": "1",
+          "scan": 2,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 49,
+          "key": "1",
+          "scan": 2,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "Spura Asara",
+      "enabled": false,
+      "trigger_vk": 49,
+      "trigger_name": "1",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1818,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "TARGET",
+      "enabled": false,
+      "trigger_vk": 49,
+      "trigger_name": "1",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 0,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        }
+      ]
+    }
+  ]
+}

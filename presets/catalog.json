@@ -282,6 +282,44 @@
           "steps": "Click(1848,29) → R → R → R → E → R"
         }
       ]
+    },
+    {
+      "id": "extra-presets",
+      "name": "[Main] Extra Presets",
+      "class": "All",
+      "role": "Utility",
+      "version": "1.0",
+      "author": "Dwenz",
+      "description": "Universal utility presets: quick Ice/Hima/Ru, Stamina, Spura Asara, and fast Target helpers.",
+      "file": "presets/extra-presets.json",
+      "combo_count": 5,
+      "preview": [
+        {
+          "name": "ICE , HIMA , RU",
+          "trigger": "Space",
+          "steps": "0 → 0 → 2ms → 7…"
+        },
+        {
+          "name": "ICE , HIMA , RU",
+          "trigger": "Space",
+          "steps": "0 → 0 → 2ms → 7…"
+        },
+        {
+          "name": "Stam",
+          "trigger": "1",
+          "steps": "Click(1041,480) → R → E → R → 1 → 1"
+        },
+        {
+          "name": "Spura Asara",
+          "trigger": "1",
+          "steps": "Click(1818,31) → R → E → R…"
+        },
+        {
+          "name": "TARGET",
+          "trigger": "1",
+          "steps": "E → E → 8"
+        }
+      ]
     }
   ]
 }
