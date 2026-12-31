@@ -10,13 +10,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1682,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 48,
           "key": "0",
           "scan": 11,
@@ -108,13 +101,6 @@
       "trigger_vk": 32,
       "trigger_name": "Space",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1682,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 48,
@@ -209,13 +195,6 @@
       "trigger_name": "1",
       "steps": [
         {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
-        {
           "type": "mouse_coord",
           "x": 1041,
           "y": 480,
@@ -274,13 +253,6 @@
       "trigger_vk": 49,
       "trigger_name": "1",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1818,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1818,
@@ -347,13 +319,6 @@
       "trigger_vk": 49,
       "trigger_name": "1",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 69,

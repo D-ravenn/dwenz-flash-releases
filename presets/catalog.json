@@ -312,7 +312,7 @@
         {
           "name": "Spura Asara",
           "trigger": "1",
-          "steps": "Click(1818,31) → R → E → R…"
+          "steps": "Click(1818,31) → R → E → R"
         },
         {
           "name": "TARGET",
