@@ -146,6 +146,69 @@
           "steps": "Click(1818,31) → R → E → R → F1 → F1…"
         }
       ]
+    },
+    {
+      "id": "set-mage",
+      "name": "[Main] Set Mage",
+      "class": "Mage",
+      "role": "PvP",
+      "version": "1.0",
+      "author": "Dwenz",
+      "description": "Official Mage PvP combo set: Slide Lauti, Sleep, Lauti Sugama, Slide & Nabad, Ice, and weapon-shield swaps.",
+      "file": "presets/set-mage.json",
+      "combo_count": 10,
+      "preview": [
+        {
+          "name": "Slide Lauti",
+          "trigger": "Space",
+          "steps": "Space → Space → R → R → R → R → R → 2…"
+        },
+        {
+          "name": "SLEEP",
+          "trigger": "]",
+          "steps": "F1 → F1 → F1 → R → R → R → R…"
+        },
+        {
+          "name": "SIDHARU , ZAKUTI, HIMA TIRIKA",
+          "trigger": "XButton1 (Mouse4)",
+          "steps": "4 → 4 → 4 → 4…"
+        },
+        {
+          "name": "LAUTI SUGAMA",
+          "trigger": "[",
+          "steps": "Space → R → R → 2 → 2 → 2 → 2…"
+        },
+        {
+          "name": "SLIDE AND NABAD",
+          "trigger": "Mouse5 (X2)",
+          "steps": "R → R → R → F2 → F2 → F2 → F2 → R…"
+        },
+        {
+          "name": "Wep on OFF Shield Slot 2",
+          "trigger": "Q",
+          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms…"
+        },
+        {
+          "name": "Wep on OFF Shield Slot1",
+          "trigger": "Tab",
+          "steps": "I → Click(1257,118) → Click(1257,118) → 150ms…"
+        },
+        {
+          "name": "ICE",
+          "trigger": "Mouse4 (X1)",
+          "steps": "R → 0 → R"
+        },
+        {
+          "name": "fire ball",
+          "trigger": "B",
+          "steps": "R → R → 7 → R → R"
+        },
+        {
+          "name": "lauti press 2",
+          "trigger": "2",
+          "steps": "R → 2"
+        }
+      ]
     }
   ]
 }

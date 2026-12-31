@@ -1,0 +1,917 @@
+{
+  "name": "[Main] Set Mage",
+  "pause_vk": 107,
+  "items": [
+    {
+      "name": "Slide Lauti",
+      "enabled": true,
+      "trigger_vk": 32,
+      "trigger_name": "Space",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 32,
+          "key": "Space",
+          "scan": 0,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 32,
+          "key": "Space",
+          "scan": 0,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down",
+          "ms": 10
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down",
+          "ms": 10
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 3,
+          "action": "down",
+          "ms": 0
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "SLEEP",
+      "enabled": true,
+      "trigger_vk": 221,
+      "trigger_name": "]",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 0,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 112,
+          "key": "F1",
+          "scan": 59,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 112,
+          "key": "F1",
+          "scan": 59,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 112,
+          "key": "F1",
+          "scan": 59,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "SIDHARU , ZAKUTI, HIMA TIRIKA",
+      "enabled": true,
+      "trigger_vk": 5,
+      "trigger_name": "XButton1 (Mouse4)",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1682,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 2
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 5
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "LAUTI SUGAMA",
+      "enabled": true,
+      "trigger_vk": 219,
+      "trigger_name": "[",
+      "steps": [
+        {
+          "type": "key",
+          "button": "LButton",
+          "vk": 32,
+          "action": "down",
+          "key": "Space"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 0,
+          "y": 0,
+          "button": "RButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 0,
+          "y": 0,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 0,
+          "y": 0,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 0,
+          "y": 0,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "SLIDE AND NABAD",
+      "enabled": true,
+      "trigger_vk": 6,
+      "trigger_name": "Mouse5 (X2)",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down",
+          "ms": 10
+        },
+        {
+          "type": "key",
+          "vk": 113,
+          "key": "F2",
+          "scan": 60,
+          "action": "down",
+          "ms": 0
+        },
+        {
+          "type": "key",
+          "vk": 113,
+          "key": "F2",
+          "scan": 60,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 113,
+          "key": "F2",
+          "scan": 60,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 113,
+          "key": "F2",
+          "scan": 60,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "Wep on OFF Shield Slot 2",
+      "enabled": true,
+      "trigger_vk": 81,
+      "trigger_name": "Q",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 0,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1122,
+          "y": 117,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1122,
+          "y": 117,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1122,
+          "y": 117,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1122,
+          "y": 117,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 150
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1163,
+          "y": 301,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1163,
+          "y": 301,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 150
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1163,
+          "y": 301,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1163,
+          "y": 301,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Wep on OFF Shield Slot1",
+      "enabled": true,
+      "trigger_vk": 9,
+      "trigger_name": "Tab",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 0,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1257,
+          "y": 118,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1257,
+          "y": 118,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1257,
+          "y": 118,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1257,
+          "y": 118,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 150
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1129,
+          "y": 295,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1129,
+          "y": 295,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 150
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1129,
+          "y": 295,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1129,
+          "y": 295,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 73,
+          "key": "I",
+          "scan": 23,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "ICE",
+      "enabled": true,
+      "trigger_vk": 5,
+      "trigger_name": "Mouse4 (X1)",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 48,
+          "key": "0",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "fire ball",
+      "enabled": true,
+      "trigger_vk": 66,
+      "trigger_name": "B",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "lauti press 2",
+      "enabled": true,
+      "trigger_vk": 50,
+      "trigger_name": "2",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "action": "down"
+        }
+      ]
+    }
+  ]
+}
