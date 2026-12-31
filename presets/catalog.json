@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "set-banar",
+      "name": "[Main] Set Banar",
+      "class": "Banar",
+      "role": "PvP",
+      "version": "1.0",
+      "author": "Dwenz",
+      "description": "Official Banar PvP combo set: Amada Cass, Bizsai, Slide Bukampaa, Gatana, and quick buff rotations.",
+      "file": "presets/set-banar.json",
+      "combo_count": 15,
+      "preview": [
+        {
+          "name": "Amada Cass",
+          "trigger": "2",
+          "steps": "Click(1041,480) → R → E → R → 2"
+        },
+        {
+          "name": "Bizsai",
+          "trigger": "3",
+          "steps": "Click(1041,480) → R → E → R → 3"
+        },
+        {
+          "name": "Utah & Badra",
+          "trigger": "4",
+          "steps": "Click(1041,480) → R → F6 → R → F6 → E…"
+        },
+        {
+          "name": "Slide Bukampaa",
+          "trigger": "F1",
+          "steps": "R → R → R → F1 → F1 → F1 → F1…"
+        },
+        {
+          "name": "Gatana",
+          "trigger": "F2",
+          "steps": "Click(1041,480) → R → E → R → F2 → F2…"
+        },
+        {
+          "name": "Slide Nauti",
+          "trigger": "F3",
+          "steps": "R → R → R → F3 → F3 → F3 → R…"
+        },
+        {
+          "name": "Ruj & Bukampaa",
+          "trigger": "F4",
+          "steps": "F3 → F3 → F3 → R → R → R → R…"
+        },
+        {
+          "name": "Buff Savitri & Arokakin",
+          "trigger": "F5",
+          "steps": "Click(1041,480) → 8 → 8 → 8 → Click(1041,480) → 1ms…"
+        },
+        {
+          "name": "Stam",
+          "trigger": "F6",
+          "steps": "R → R → 6 → 6 → 6 → R → R…"
+        },
+        {
+          "name": "Party Sync",
+          "trigger": "R",
+          "steps": "Click(0,0) → R → R → R → R → R…"
+        },
+        {
+          "name": "HP POTS",
+          "trigger": "V",
+          "steps": "F5 → 9"
+        },
+        {
+          "name": "Wep on OFF Shield Slot 2",
+          "trigger": "Q",
+          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms…"
+        },
+        {
+          "name": "Wep on OFF Shield Slot1",
+          "trigger": "Tab",
+          "steps": "I → Click(1257,118) → Click(1257,118) → 150ms…"
+        },
+        {
+          "name": "Wep on OFF Shield slot 3",
+          "trigger": "Space",
+          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms…"
+        },
+        {
+          "name": "Ruj & Bukampaa",
+          "trigger": "XButton1 (Mouse4)",
+          "steps": "F1 → F1 → R → R → R → F4"
+        }
+      ]
+    }
+  ]
+}
