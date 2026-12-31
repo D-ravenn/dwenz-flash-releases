@@ -1,0 +1,1856 @@
+{
+  "name": "[Main] Set Druka",
+  "pause_vk": 107,
+  "items": [
+    {
+      "name": "Vega",
+      "enabled": false,
+      "trigger_vk": 221,
+      "trigger_name": "]",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1818,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "Divanda",
+      "enabled": false,
+      "trigger_vk": 219,
+      "trigger_name": "[",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1818,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "BLIND",
+      "enabled": false,
+      "trigger_vk": 74,
+      "trigger_name": "J",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 0,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Agupta",
+      "enabled": false,
+      "trigger_vk": 86,
+      "trigger_name": "V",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1818,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "Akila",
+      "enabled": false,
+      "trigger_vk": 55,
+      "trigger_name": "7",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 181,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 181,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 181,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Party Sync",
+      "enabled": false,
+      "trigger_vk": 50,
+      "trigger_name": "2",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1080,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Hide - Vega - Divanda - Akila",
+      "enabled": true,
+      "trigger_vk": 5,
+      "trigger_name": "Mouse4 (X1)",
+      "steps": [
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 117,
+          "key": "F6",
+          "scan": 64,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 117,
+          "key": "F6",
+          "scan": 64,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 118,
+          "key": "F7",
+          "scan": 65,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 420
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 200
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 500
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 1215
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "Hide - Blind - Vega - Divanda - Akila",
+      "enabled": false,
+      "trigger_vk": 5,
+      "trigger_name": "XButton1 (Mouse4)",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1080,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 118,
+          "key": "F7",
+          "scan": 65,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 55,
+          "key": "7",
+          "scan": 8,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 117,
+          "key": "F6",
+          "scan": 64,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 117,
+          "key": "F6",
+          "scan": 64,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 117,
+          "key": "F6",
+          "scan": 64,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 117,
+          "key": "F6",
+          "scan": 64,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 365
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 340
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 670
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 54,
+          "key": "6",
+          "scan": 7,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 56,
+          "key": "8",
+          "scan": 9,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Divanda",
+      "enabled": false,
+      "trigger_vk": 72,
+      "trigger_name": "H",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1080,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 118,
+          "key": "F7",
+          "scan": 65,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Divanda",
+      "enabled": false,
+      "trigger_vk": 6,
+      "trigger_name": "XButton2 (Mouse5)",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1080,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 118,
+          "key": "F7",
+          "scan": 65,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1080,
+          "y": 788,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        }
+      ]
+    },
+    {
+      "name": "Blind - Vega - Divanda - Agupta",
+      "enabled": false,
+      "trigger_vk": 81,
+      "trigger_name": "Q",
+      "steps": [
+        {
+          "type": "key",
+          "vk": 0,
+          "key": "VK_0x00",
+          "scan": 1818,
+          "action": "up"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 50,
+          "key": "2",
+          "scan": 3,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 51,
+          "key": "3",
+          "scan": 4,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 52,
+          "key": "4",
+          "scan": 5,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "delay",
+          "ms": 350
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1818,
+          "y": 31,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "scan": 18,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "scan": 19,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 53,
+          "key": "5",
+          "scan": 6,
+          "action": "down"
+        }
+      ]
+    },
+    {
+      "name": "normal casting",
+      "enabled": true,
+      "trigger_vk": 32,
+      "trigger_name": "Space",
+      "steps": [
+        {
+          "type": "mouse_coord",
+          "x": 1848,
+          "y": 29,
+          "button": "LButton",
+          "vk": 1,
+          "action": "down"
+        },
+        {
+          "type": "mouse_coord",
+          "x": 1848,
+          "y": 29,
+          "button": "LButton",
+          "vk": 1,
+          "action": "up"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 69,
+          "key": "E",
+          "action": "down"
+        },
+        {
+          "type": "key",
+          "vk": 82,
+          "key": "R",
+          "action": "down"
+        }
+      ]
+    }
+  ]
+}

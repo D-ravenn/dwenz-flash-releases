@@ -209,6 +209,79 @@
           "steps": "R → 2"
         }
       ]
+    },
+    {
+      "id": "set-druka",
+      "name": "[Main] Set Druka",
+      "class": "Druka",
+      "role": "PvP",
+      "version": "1.0",
+      "author": "Dwenz",
+      "description": "Official Druka PvP & Party Sync combo set: Vega, Divanda, Blind, Agupta, Akila, and Hide burst chains.",
+      "file": "presets/set-druka.json",
+      "combo_count": 12,
+      "preview": [
+        {
+          "name": "Vega",
+          "trigger": "]",
+          "steps": "3 → 3 → 3"
+        },
+        {
+          "name": "Divanda",
+          "trigger": "[",
+          "steps": "4 steps"
+        },
+        {
+          "name": "BLIND",
+          "trigger": "J",
+          "steps": "2 → 2 → 2 → R…"
+        },
+        {
+          "name": "Agupta",
+          "trigger": "V",
+          "steps": "Click(1818,31) → R → E → R → 5 → 5…"
+        },
+        {
+          "name": "Akila",
+          "trigger": "7",
+          "steps": "Click(181,31) → R → E → R"
+        },
+        {
+          "name": "Party Sync",
+          "trigger": "2",
+          "steps": "2 → R → R → R → R → Click(1080,788)…"
+        },
+        {
+          "name": "Hide - Vega - Divanda - Akila",
+          "trigger": "Mouse4 (X1)",
+          "steps": "Click(1818,31) → 7 → 7 → F6 → F6 → Click(1818,31)…"
+        },
+        {
+          "name": "Hide - Blind - Vega - Divanda - Akila",
+          "trigger": "XButton1 (Mouse4)",
+          "steps": "Click(1818,31) → R → E → R → Click(1818,31)…"
+        },
+        {
+          "name": "Divanda",
+          "trigger": "H",
+          "steps": "Click(1818,31) → R → R → E → F7 → 4…"
+        },
+        {
+          "name": "Divanda",
+          "trigger": "XButton2 (Mouse5)",
+          "steps": "R → F7 → 4 → 4 → 4 → Click(1080,788)…"
+        },
+        {
+          "name": "Blind - Vega - Divanda - Agupta",
+          "trigger": "Q",
+          "steps": "Click(1818,31) → R → E → R → 2 → 2…"
+        },
+        {
+          "name": "normal casting",
+          "trigger": "Space",
+          "steps": "Click(1848,29) → R → R → R → E → R"
+        }
+      ]
     }
   ]
 }
