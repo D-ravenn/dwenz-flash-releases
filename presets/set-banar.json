@@ -9,13 +9,6 @@
       "trigger_name": "2",
       "steps": [
         {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
-        {
           "type": "mouse_coord",
           "x": 1041,
           "y": 480,
@@ -68,13 +61,6 @@
       "trigger_name": "3",
       "steps": [
         {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
-        {
           "type": "mouse_coord",
           "x": 1041,
           "y": 480,
@@ -126,13 +112,6 @@
       "trigger_vk": 52,
       "trigger_name": "4",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1041,
@@ -236,13 +215,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 82,
           "key": "R",
           "scan": 19,
@@ -320,13 +292,6 @@
       "trigger_name": "F2",
       "steps": [
         {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
-        {
           "type": "mouse_coord",
           "x": 1041,
           "y": 480,
@@ -392,13 +357,6 @@
       "trigger_vk": 114,
       "trigger_name": "F3",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 82,
@@ -470,13 +428,6 @@
       "trigger_vk": 115,
       "trigger_name": "F4",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 114,
@@ -555,13 +506,6 @@
       "trigger_vk": 116,
       "trigger_name": "F5",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 1041,
@@ -678,13 +622,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 82,
           "key": "R",
           "scan": 19,
@@ -747,13 +684,6 @@
       "trigger_vk": 82,
       "trigger_name": "R",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
         {
           "type": "mouse_coord",
           "x": 0,
@@ -843,13 +773,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1041,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 116,
           "key": "F5",
           "scan": 63,
@@ -870,13 +793,6 @@
       "trigger_vk": 81,
       "trigger_name": "Q",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 73,
@@ -987,13 +903,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 73,
           "key": "I",
           "scan": 23,
@@ -1102,13 +1011,6 @@
       "steps": [
         {
           "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 1195,
-          "action": "up"
-        },
-        {
-          "type": "key",
           "vk": 73,
           "key": "I",
           "scan": 23,
@@ -1215,13 +1117,6 @@
       "trigger_vk": 5,
       "trigger_name": "XButton1 (Mouse4)",
       "steps": [
-        {
-          "type": "key",
-          "vk": 0,
-          "key": "VK_0x00",
-          "scan": 0,
-          "action": "up"
-        },
         {
           "type": "key",
           "vk": 112,

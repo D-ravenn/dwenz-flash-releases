@@ -25,42 +25,42 @@
         {
           "name": "Utah & Badra",
           "trigger": "4",
-          "steps": "Click(1041,480) → R → F6 → R → F6 → E…"
+          "steps": "Click(1041,480) → R → F6 → R → F6 → E → F6…"
         },
         {
           "name": "Slide Bukampaa",
           "trigger": "F1",
-          "steps": "R → R → R → F1 → F1 → F1 → F1…"
+          "steps": "R → R → R → F1 → F1 → F1 → F1 → R…"
         },
         {
           "name": "Gatana",
           "trigger": "F2",
-          "steps": "Click(1041,480) → R → E → R → F2 → F2…"
+          "steps": "Click(1041,480) → R → E → R → F2 → F2 → F2"
         },
         {
           "name": "Slide Nauti",
           "trigger": "F3",
-          "steps": "R → R → R → F3 → F3 → F3 → R…"
+          "steps": "R → R → R → F3 → F3 → F3 → R → R…"
         },
         {
           "name": "Ruj & Bukampaa",
           "trigger": "F4",
-          "steps": "F3 → F3 → F3 → R → R → R → R…"
+          "steps": "F3 → F3 → F3 → R → R → R → R → F4…"
         },
         {
           "name": "Buff Savitri & Arokakin",
           "trigger": "F5",
-          "steps": "Click(1041,480) → 8 → 8 → 8 → Click(1041,480) → 1ms…"
+          "steps": "Click(1041,480) → 8 → 8 → 8 → Click(1041,480) → 1ms → Click(1041,480)…"
         },
         {
           "name": "Stam",
           "trigger": "F6",
-          "steps": "R → R → 6 → 6 → 6 → R → R…"
+          "steps": "R → R → 6 → 6 → 6 → R → R → R"
         },
         {
           "name": "Party Sync",
           "trigger": "R",
-          "steps": "Click(0,0) → R → R → R → R → R…"
+          "steps": "Click(0,0) → R → R → R → R → R → R…"
         },
         {
           "name": "HP POTS",
@@ -70,17 +70,17 @@
         {
           "name": "Wep on OFF Shield Slot 2",
           "trigger": "Q",
-          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms…"
+          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms → Click(1163,301)…"
         },
         {
           "name": "Wep on OFF Shield Slot1",
           "trigger": "Tab",
-          "steps": "I → Click(1257,118) → Click(1257,118) → 150ms…"
+          "steps": "I → Click(1257,118) → Click(1257,118) → 150ms → Click(1129,295)…"
         },
         {
           "name": "Wep on OFF Shield slot 3",
           "trigger": "Space",
-          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms…"
+          "steps": "I → Click(1122,117) → Click(1122,117) → 150ms → Click(1195,289)…"
         },
         {
           "name": "Ruj & Bukampaa",
