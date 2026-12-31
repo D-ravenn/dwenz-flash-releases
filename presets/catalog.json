@@ -229,17 +229,17 @@
         {
           "name": "Divanda",
           "trigger": "[",
-          "steps": "4 steps"
+          "steps": "3 steps"
         },
         {
           "name": "BLIND",
           "trigger": "J",
-          "steps": "2 → 2 → 2 → R…"
+          "steps": "2 → 2 → 2 → R → R…"
         },
         {
           "name": "Agupta",
           "trigger": "V",
-          "steps": "Click(1818,31) → R → E → R → 5 → 5…"
+          "steps": "Click(1818,31) → R → E → R → 5 → 5 → 5"
         },
         {
           "name": "Akila",
@@ -259,22 +259,22 @@
         {
           "name": "Hide - Blind - Vega - Divanda - Akila",
           "trigger": "XButton1 (Mouse4)",
-          "steps": "Click(1818,31) → R → E → R → Click(1818,31)…"
+          "steps": "Click(1818,31) → R → E → R → Click(1818,31) → 7…"
         },
         {
           "name": "Divanda",
           "trigger": "H",
-          "steps": "Click(1818,31) → R → R → E → F7 → 4…"
+          "steps": "Click(1818,31) → R → R → E → F7 → 4 → 4…"
         },
         {
           "name": "Divanda",
           "trigger": "XButton2 (Mouse5)",
-          "steps": "R → F7 → 4 → 4 → 4 → Click(1080,788)…"
+          "steps": "R → F7 → 4 → 4 → 4 → Click(1080,788) → Click(1080,788)…"
         },
         {
           "name": "Blind - Vega - Divanda - Agupta",
           "trigger": "Q",
-          "steps": "Click(1818,31) → R → E → R → 2 → 2…"
+          "steps": "Click(1818,31) → R → E → R → 2 → 2 → 2…"
         },
         {
           "name": "normal casting",
